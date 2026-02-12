@@ -1,0 +1,80 @@
+
+<suite name="Suite">
+  <test  name="Test" enabled ="false">
+    <classes>
+      <class name="tests.logintest"/>
+    </classes>
+  </test> <!-- Test -->
+   
+   <test  name="TextBoxText" enabled ="false">
+    <classes>
+      <class name="tests.TextBoxText"/>
+    </classes>
+  </test> <!-- Test -->
+
+     
+   <test  name="CheckBoxText" enabled ="false">
+    <classes>
+      <class name="tests.CheckBoxText"/>
+    </classes>
+  </test> <!-- Test -->
+ 
+  
+  <test  name="WebTableText" enabled ="false">
+    <classes>
+      <class name="tests.WebTableText"/>
+    </classes>
+  </test> <!-- Test -->
+      
+  <test  name="LinksTest" enabled ="false">
+    <classes>
+      <class name="tests.LinksTest"/>
+    </classes>
+  </test> <!-- Test -->
+    
+  <test  name="UploadandDownlodTest" enabled ="false">
+    <classes>
+      <class name="tests.UploadandDownlodTest"/>
+    </classes>
+  </test> <!-- Test -->
+  
+    
+  <test  name="AlertTest " enabled ="true">
+    <classes>
+      <class name="tests.AlertTest "/>
+    </classes>
+  </test> <!-- Test -->
+ 
+    
+  <test  name="FrameTest  " enabled ="false">
+    <classes>
+      <class name="tests.FrameTest  "/>
+    </classes>
+  </test> <!-- Test -->
+ 
+    
+  <test  name="ToolTipTest  " enabled ="true">
+    <classes>
+      <class name="tests.ToolTipTest  "/>
+    </classes>
+  </test> <!-- Test -->
+      
+</suite> <!-- Suite -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
